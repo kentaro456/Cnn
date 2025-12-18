@@ -1,0 +1,31 @@
+# GPU-optimized configuration for Cat vs Dog CNN Classifier
+# Designed for CUDA 12.1 and modern GPUs
+
+# Data settings
+image_size: [224, 224]
+batch_size: 128  # Increased for GPU
+validation_split: 0.2
+num_workers: 8  # More workers for GPU
+seed: 1337
+
+# Model settings
+num_classes: 2
+dropout_rate: 0.3  # Slightly more dropout for larger batches
+
+# Training settings
+epochs: 100  # More epochs with early stopping
+learning_rate: 0.001  # Higher LR for larger batches
+weight_decay: 0.00001
+early_stopping_patience: 15
+reduce_lr_patience: 5
+reduce_lr_factor: 0.5
+
+# GPU settings
+use_cuda: true
+mixed_precision: true  # Essential for GPU performance
+
+# Data augmentation (more aggressive for GPU training)
+use_augmentation: true
+horizontal_flip: true
+rotation_range: 0.15
+zoom_range: 0.15

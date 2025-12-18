@@ -1,0 +1,30 @@
+# Base configuration for Cat vs Dog CNN Classifier
+
+# Data settings
+image_size: [224, 224]
+batch_size: 64
+validation_split: 0.2
+num_workers: 4
+seed: 1337
+
+# Model settings
+num_classes: 2
+dropout_rate: 0.25
+
+# Training settings
+epochs: 50
+learning_rate: 0.0003
+weight_decay: 0.00001
+early_stopping_patience: 10
+reduce_lr_patience: 5
+reduce_lr_factor: 0.5
+
+# GPU settings
+use_cuda: true
+mixed_precision: true
+
+# Data augmentation
+use_augmentation: true
+horizontal_flip: true
+rotation_range: 0.1
+zoom_range: 0.1

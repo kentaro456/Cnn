@@ -1,0 +1,30 @@
+# Quick test configuration for debugging
+
+# Data settings
+image_size: [224, 224]
+batch_size: 16
+validation_split: 0.2
+num_workers: 2
+seed: 1337
+
+# Model settings
+num_classes: 2
+dropout_rate: 0.25
+
+# Training settings
+epochs: 5  # Just a few epochs for testing
+learning_rate: 0.001
+weight_decay: 0.00001
+early_stopping_patience: 3
+reduce_lr_patience: 2
+reduce_lr_factor: 0.5
+
+# GPU settings
+use_cuda: true
+mixed_precision: false  # Disable for easier debugging
+
+# Data augmentation
+use_augmentation: false  # Disable for faster testing
+horizontal_flip: false
+rotation_range: 0.0
+zoom_range: 0.0

@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Data files
+data/
+!data/raw/.gitkeep
+*.csv
+*.zip
+*.tar.gz
+
+# Model files
+models/*.pth
+models/*.pt
+models/*.keras
+models/*.h5
+models/checkpoints/*.pth
+!models/.gitkeep
+!models/checkpoints/.gitkeep
+
+# Logs
+logs/
+*.log
+runs/
+tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Images (except example)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+!example.jpg
+
+# Kaggle
+kagglecatsanddogs_*.zip
+*.pdf
+
+# Other
+.env
+.env.local
+secrets/
+*.pkl
+*.pickle
